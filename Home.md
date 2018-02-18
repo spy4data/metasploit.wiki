@@ -7,11 +7,12 @@ $ curl -LO https://github.com/spy4data/metasploit/blob/master/metasploit.sh
 
 $ ls
 $ sh metasploit.sh
+$ chmod 777 metasploit.sh
 $ ls
 $ cd metasploitframework
 $ ./msfconsole
 
-if you have got error "Bundell insall"
+if you have got error "Bundle insall"
 type
 $ bundle install
 $ ./msfconsole
