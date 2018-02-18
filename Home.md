@@ -16,4 +16,4 @@ type
 $ bundle install
 $ ./msfconsole
 ##################### SUBSCRIBE MY CHANNEL https://www.youtube.com/channel/UCRc5oCXcbjZmRwD9c6bqlCQ ##################
-#################### Visit My Blog https://www.spy4data.wordpress.com/################################################
+#################### Visit My Blog https://www.spy4data.wordpress.com/ ###############################
